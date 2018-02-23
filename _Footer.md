@@ -1,0 +1,1 @@
+(C) 2018 - Jirduino has been released under Apache 2.0 License
