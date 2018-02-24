@@ -1,7 +1,10 @@
 Here there are explained some examples applications based on Jirduino library
 ## Download and install
 
+
+
 ## Initialize Device
+Before instantiate IRDevice object, you need con config Arduino port, using a SerialDuino LinkDevice class: ComLinkDevice works with  USB, UART, COM or any wired serial link. 
 
 
 ## Example 1: IRDuino Sender
