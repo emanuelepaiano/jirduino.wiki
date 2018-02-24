@@ -2,7 +2,6 @@ Here there are explained some examples applications based on Jirduino library
 ## 1) Download and install
 
 
-
 ## 2) Initialize Port
 Before instantiate IRDevice object, you need con config Arduino port, using a SerialDuino LinkDevice class: ComLinkDevice works with  USB, UART, COM or any wired serial link. 
 
@@ -82,12 +81,7 @@ Using IRDevice.send() interface, you can send IR signal from Arduino.
     ir.sendData(new Signal(Protocols.NECx, "E0E040BF", 32));
 </pre>
 
-
-## Example 2: IRDuino Signal Converter
-
-
-
-## Example 3: IRduino Sniffer
+## Example 2: IRduino Sniffer
 <pre>
     /* It return /dev/ttyUSB0 on Linux */
     String port=ComLinkDevice.getPortByName("ttyUSB0")
@@ -113,4 +107,42 @@ Using IRDevice.send() interface, you can send IR signal from Arduino.
     /* wait for receiving signal and print to console */
     while(true)
        System.out.println(ir.waitResponse());
+</pre>
+
+
+## Example 3: IRDuino Signal Converter
+<pre>
+    /* It return /dev/ttyUSB0 on Linux */
+    String port=ComLinkDevice.getPortByName("ttyUSB0")
+
+    /* Port Speed */
+    int speedPort=ComLinkDevice.BAUDRATE_9600;
+
+    /* Creating Arduino port by ComLinkDevice interface */
+    ComLinkDevice port=new ComLinkDevice(port, speedPort);
+
+    /* creating IR virtual device based on IRLib2 Sketch */	
+    IRDevice ir=new IRLib2Device(port);
+
+    /* Initializing device */	
+    ir.init();
+
+    /* NECx input signal  */
+    Signal source=new Signal(Protocols.NECx, "E0E040BF", 32);
+    
+    /* NEC output signal  */
+    Signal source=new Signal(Protocols.NEC, "FFEA15", 32);
+
+    /* Creating new converter instance  and SignalTable */		
+    SignalConverter converter=new SignalConverter(new SignalRuleTable(),ir);
+    
+    /* Adding Rule converter to table */	   
+    converter.addRule(source, target);
+    
+    /* Print events on consoles */
+    converter.setDebugModeOn(true);
+    
+    Thread T1=new Thread(converter);
+    T1.start();
+
 </pre>
