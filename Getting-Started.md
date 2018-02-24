@@ -4,7 +4,11 @@ Here there are explained some examples applications based on Jirduino library
 Using IRDevice.send() interface, you can send IR signal from Arduino. 
 
 <pre>
-    ComLinkDevice port=new ComLinkDevice(ComLinkDevice.getPortByName("ttyUSB0"), ComLinkDevice.BAUDRATE_9600);
+    String port=ComLinkDevice.getPortByName("ttyUSB0")
+
+    int speedPort=ComLinkDevice.BAUDRATE_9600;
+
+    ComLinkDevice port=new ComLinkDevice(port, speedPort);
 		
     IRDevice ir=new IRLib2Device(port);
 		
