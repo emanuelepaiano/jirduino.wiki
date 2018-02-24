@@ -59,7 +59,7 @@ Now you need to istantiate IRDevice using an IRDevice's implementation (like IRL
 
 
 ## Example 1: IRDuino Sender
-Using IRDevice.send() interface, you can send IR signal from Arduino. 
+Using IRDevice.send() interface, you can send IR signal from Arduino. It require a Signal object as argument. Next code work with some Samsung Tv models, sending NECx POWER signal: 
 
 <pre>
     /* It return /dev/ttyUSB0 on Linux */
@@ -80,6 +80,8 @@ Using IRDevice.send() interface, you can send IR signal from Arduino.
      /* Sending POWER commands on Samsung TV */		
     ir.sendData(new Signal(Protocols.NECx, "E0E040BF", 32));
 </pre>
+
+Protocol list are listed as static fields into Protocols class.
 
 ## Example 2: IRduino Sniffer
 <pre>
