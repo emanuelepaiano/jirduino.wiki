@@ -1,4 +1,8 @@
 Here there are explained some examples applications based on Jirduino library
+##Download and install
+
+##Initialize Device
+
 
 ## Example 1: IRDuino Sender
 Using IRDevice.send() interface, you can send IR signal from Arduino. 
