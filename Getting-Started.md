@@ -16,7 +16,7 @@ You can use ttyUSBx (where x is an integer) for USB wired link with Arduino, and
     int speedPort=ComLinkDevice.BAUDRATE_9600;
 </pre>
 
-For UART link on Raspberry Pi:
+For UART link on Raspbian (Raspberry Pi):
 
 <pre>
     /* It return /dev/ttyAMA0 on Linux */
