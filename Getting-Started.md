@@ -37,7 +37,7 @@ You can use COMx (where x is an integer) for USB/COM wired link with Arduino, an
 </pre>
 
 ### Autoscan (for other OS like MACOSX, BSD, etc)
-You can use static method ComLinkDevice.getPorts() to get avalable ports on your system. 
+You can use static method ComLinkDevice.getPorts() to get available ports on your system. 
 <pre>
     /* get first port */
     String port=ComLinkDevice.getPorts()[0];
