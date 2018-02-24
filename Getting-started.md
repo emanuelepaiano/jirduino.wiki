@@ -114,7 +114,7 @@ This code receive input data and print them on console, using IRDevice.setPassiv
 
 
 ## Example 3: IRDuino Signal Converter
-You can convert IR signals using SignalConverter class: it accept a SignalRule table containing source signal and output converted signal, so you can control IRDevice with another controller. Next code convert Samsung NECx code into NEC code:
+You can convert IR signals using SignalConverter class: it accept a SignalRule table containing source signal and output converted signal, so you can control remote device with another controller. Next code convert Samsung NECx signal into NEC signal:
 
 <pre>
     /* It return /dev/ttyUSB0 on Linux */
