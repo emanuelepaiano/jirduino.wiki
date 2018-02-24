@@ -84,6 +84,7 @@ Using IRDevice.send() interface, you can send IR signal from Arduino. It require
 Protocol list are listed as static fields into Protocols class.
 
 ## Example 2: IRduino Sniffer
+This code receive input data and print them on console, using IRDevice.setPassiveSnifferMode() and IRDevice.waitResponse() methods:
 <pre>
     /* It return /dev/ttyUSB0 on Linux */
     String port=ComLinkDevice.getPortByName("ttyUSB0")
@@ -113,6 +114,8 @@ Protocol list are listed as static fields into Protocols class.
 
 
 ## Example 3: IRDuino Signal Converter
+You can convert IR signals using SignalConverter class: it accept a SignalRule table containing source signal and output converted signal, so you can control IRDevice with another controller. Next code convert Samsung NECx code into NEC code:
+
 <pre>
     /* It return /dev/ttyUSB0 on Linux */
     String port=ComLinkDevice.getPortByName("ttyUSB0")
