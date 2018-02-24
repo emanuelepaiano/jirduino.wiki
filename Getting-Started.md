@@ -46,7 +46,7 @@ You can use static method ComLinkDevice.getPorts() to get available ports on you
     int speedPort=ComLinkDevice.BAUDRATE_9600;
 </pre>
 
-### 3) Instantiate IRDevice
+## 3) Instantiate IRDevice
 Now you need to istantiate IRDevice using an IRDevice's implementation (like IRLib2Device) presents into org.jirduino.drivers package.
 
 <pre>
