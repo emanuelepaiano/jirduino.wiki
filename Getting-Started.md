@@ -26,6 +26,27 @@ If you connected Arduino on UART Raspberry Pi:
     int speedPort=ComLinkDevice.BAUDRATE_9600;
 </pre>
 
+### For Windows
+You can use COMx (where x is an integer) for USB/COM wired link with Arduino, and baudrate (often Arduino works to 9600bps). 
+<pre>
+    /* It return COM1 on Windows */
+    String port=ComLinkDevice.getPortByName("COM1");
+
+    /* Port Speed */
+    int speedPort=ComLinkDevice.BAUDRATE_9600;
+</pre>
+
+### Autoscan (for other OS like MACOSX, BSD, etc)
+You can use static method ComLinkDevice.getPorts() to get avalable ports on your system. 
+<pre>
+    /* get first port */
+    String port=ComLinkDevice.getPorts()[0];
+
+    /* Port Speed */
+    int speedPort=ComLinkDevice.BAUDRATE_9600;
+</pre>
+
+
 ## Example 1: IRDuino Sender
 Using IRDevice.send() interface, you can send IR signal from Arduino. 
 
