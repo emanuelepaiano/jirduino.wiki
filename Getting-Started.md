@@ -1,7 +1,7 @@
 Here there are explained some examples applications based on Jirduino library
-##Download and install
+## Download and install
 
-##Initialize Device
+## Initialize Device
 
 
 ## Example 1: IRDuino Sender
