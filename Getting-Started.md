@@ -85,4 +85,32 @@ Using IRDevice.send() interface, you can send IR signal from Arduino.
 
 ## Example 2: IRDuino Signal Converter
 
+
+
 ## Example 3: IRduino Sniffer
+<pre>
+    /* It return /dev/ttyUSB0 on Linux */
+    String port=ComLinkDevice.getPortByName("ttyUSB0")
+
+    /* Port Speed */
+    int speedPort=ComLinkDevice.BAUDRATE_9600;
+
+    /* Creating Arduino port by ComLinkDevice interface */
+    ComLinkDevice port=new ComLinkDevice(port, speedPort);
+
+    /* creating IR virtual device based on IRLib2 Sketch */	
+    IRDevice ir=new IRLib2Device(port);
+
+    /* Initializing device */	
+    ir.init();
+
+     /* Enable Passive Mode (disabling other operations) */	
+    ir.setPassiveSnifferMode(true);
+
+    /* Enable Receiver */
+    ir.setReceiverEnabled(true);
+    
+    /* wait for receiving signal and print to console */
+    while(true)
+       System.out.println(ir.waitResponse());
+</pre>
