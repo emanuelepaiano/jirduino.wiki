@@ -14,7 +14,7 @@ Using IRDevice.send() interface, you can send IR signal from Arduino.
 		
     ir.init();
 		
-    ir.sendData(new Signal(Integer.valueOf(args[2]), args[3], Integer.valueOf(args[4])));
+    ir.sendData(new Signal(Protocols.NECx, "E0E040BF", 32));
 </pre>
 
 
