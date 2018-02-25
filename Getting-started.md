@@ -35,10 +35,10 @@ You can use COMx (where x is an integer) for USB/COM wired link with Arduino, an
     int speedPort=ComLinkDevice.BAUDRATE_9600;
 </pre>
 
-### Scan available port  
+### Other OS: scanning available port  
 You can use static method ComLinkDevice.getPorts() to get available ports on your system. 
 <pre>
-    /* get first port */
+    /* get first available serial port */
     String port=ComLinkDevice.getPorts()[0];
 
     /* Port Speed */
