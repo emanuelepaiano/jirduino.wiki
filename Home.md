@@ -11,19 +11,6 @@ Main Java features:
   <li>IR Remote controller simulator, with JSON keys mapped</li>
 </ul>
 
-## Easy to use
-
-<pre>
-
-     /* Initializing Device */		
-    IRDevice ir=new IRLib2Device(arduinoPort);
-    
-    // .. Other code
-
-     /* Sending 0xE0E040BF commands on Samsung TV */		
-    ir.sendData(new Signal(Protocols.NECx, "E0E040BF", 32));
-</pre>
-
 For setup, configuration and tutorials, see jIRDuino Wiki: 
 [Getting Started](https://goo.gl/wXvFBh)
 
