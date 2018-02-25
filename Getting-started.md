@@ -3,7 +3,7 @@ Here there are explained some examples applications based on Jirduino library
 
 
 ## 2) Initialize Port
-Before instantiate IRDevice object, you need con config Arduino port, using a SerialDuino LinkDevice class: ComLinkDevice works with  USB, UART, COM or any wired serial link. 
+Before instantiate IRDevice object, you need configure Arduino port, using a SerialDuino LinkDevice class: ComLinkDevice works with  USB, UART, COM or any wired serial link. 
 
 ### For Linux 
 You can use ttyUSBx (where x is an integer) for USB wired link with Arduino, and baudrate (often Arduino works to 9600bps). 
