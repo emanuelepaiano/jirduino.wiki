@@ -2,7 +2,7 @@ Here there are explained some examples applications based on Jirduino library
 ## 1) Download and install
 
 
-## 2) Initialize Port
+## 2) Java setup: initialize port
 Before instantiate IRDevice object, you need configure Arduino port, using a SerialDuino LinkDevice class: ComLinkDevice works with  USB, UART, COM or any wired serial link. 
 
 ### For Linux 
