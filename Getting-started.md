@@ -7,7 +7,8 @@ In first step, you need to setup your Arduino (or compatible) device with IRDuin
 On hardware side, you can use Arduino (or compatible device). At moment, only IRLib2-based sketch is supported, and you can find it at https://goo.gl/qnMrjz.
 
 ### Preparing Java environment: import library into project
-On Java side, you need import jirduino JAR file into your projects. In Eclipse IDE, copy jar file in filesystem and import it clicking with right button on project and using Build Path -> Add external archives. Downloadable JARs can be found into irduino-library directory. Warning: you need also, to copy "data" folder into project root directory.
+On Java side, you need import jirduino JAR file into your projects. In Eclipse IDE, copy jar file in filesystem and import it clicking with right button on project and using Build Path -> Add external archives. Downloadable JARs can be downloaded from irduino-library directory or from releases repository section. Warning: you need 
+unpack jirduino-current.zip, import jar file and copy "data/" directory on project root folder.
 
 ## 2) Initializing port on Java
 Before instantiate IRDevice object, you need configure Arduino port, using a SerialDuino LinkDevice class: ComLinkDevice works with  USB, UART, COM or any wired serial link. 
