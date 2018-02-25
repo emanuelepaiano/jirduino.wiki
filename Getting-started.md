@@ -1,4 +1,5 @@
-In this page will be described setup, configurations and Java examples with jIRDuino.
+In this page will be described setup, configurations and jIRDuino examples.
+
 ## 1) Download and install
 In first step, you need to setup your Arduino (or compatible) device with IRDuino sketch. Second step is importing jirduino jar file (and configuration folder "data") into your project, using a Java IDE.
  
