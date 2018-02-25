@@ -1,6 +1,6 @@
 Here there are explained some examples applications based on Jirduino library
 ## 1) Download and install
-In first step, you need to setup your Arduino (or compatible) device with IRDuino sketch. Second step is importing jirduino jar file (and config folder) into your project, using Java IDE (like Eclipse).
+In first step, you need to setup your Arduino (or compatible) device with IRDuino sketch. Second step is importing jirduino jar file (and configuration folder "data") into your project, using a Java IDE.
  
 ### Preparing device
 On hardware side, you can use Arduino (or compatible device) as microcontroller. At moment, only IRLib2-based sketch is supported, and you can find it here. You can find circuit scheme and Arduino sketch also.
