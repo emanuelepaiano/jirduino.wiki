@@ -144,7 +144,7 @@ You can convert IR signals using SignalConverter class: it accept a SignalRule t
     Signal source=new Signal(Protocols.NECx, "E0E040BF", 32);
     
     /* NEC output signal  */
-    Signal source=new Signal(Protocols.NEC, "FFEA15", 32);
+    Signal target=new Signal(Protocols.NEC, "FFEA15", 32);
 
     /* Creating new converter instance  and SignalTable */		
     SignalConverter converter=new SignalConverter(new SignalRuleTable(),ir);
